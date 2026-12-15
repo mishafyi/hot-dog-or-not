@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Toaster } from "sonner";
 import { NavHeader } from "@/components/nav-header";
@@ -36,6 +37,7 @@ export default function RootLayout({
         <NavHeader />
         <main className="container mx-auto px-4 py-6">{children}</main>
         <Toaster theme="dark" />
+        <Script src="https://analytics.myclaudeapp.com/script.js" data-website-id="cba8a08d-d146-49be-b075-cdf8d6dccac1" strategy="afterInteractive" />
       </body>
     </html>
   );
