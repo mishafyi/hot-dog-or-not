@@ -38,6 +38,7 @@ export default function RootLayout({
         <main className="container mx-auto px-4 py-6">{children}</main>
         <Toaster theme="dark" />
         <Script src="https://analytics.myclaudeapp.com/script.js" data-website-id="cba8a08d-d146-49be-b075-cdf8d6dccac1" strategy="afterInteractive" />
+        <Script src="https://myclaudeapp.com/consent/consent.js" data-ga="G-PYWFSPJHES" strategy="afterInteractive" />
       </body>
     </html>
   );
